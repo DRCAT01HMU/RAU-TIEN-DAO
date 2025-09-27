@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Quan Toàn Diện Về Rau Tiền Đạo (Placenta Previa)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+        }
+        .gradient-text {
+            background-image: linear-gradient(to right, #06b6d4, #3b82f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .section-container {
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        .section-container.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .ecg-line {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 100px;
+            transform: translateY(-50%);
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none'/%3e%3cpath d='M0 50 L20 50 L25 35 L35 65 L40 50 L100 50' stroke='%2393c5fd' stroke-width='1' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+            animation: ecg-flow 20s linear infinite;
+            opacity: 0.2;
+        }
+        @keyframes ecg-flow {
+            from { stroke-dashoffset: 20; }
+            to { stroke-dashoffset: 1000; }
+        }
+        .key-point-cell { background-color: #e0f2fe; }
+        .danger-highlight { background-color: #fee2e2; color: #b91c1c; padding: 2px 6px; border-radius: 4px; font-weight: 600; display: inline-flex; align-items: center; }
+        .warning-highlight { background-color: #fef3c7; color: #a16207; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+        .safe-highlight { background-color: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+        .info-highlight { background-color: #e0e7ff; color: #3730a3; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+        .table-icon { width: 1.25rem; height: 1.25rem; margin-right: 0.5rem; color: #0891b2; }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Watermark -->
+    <div class="fixed bottom-5 right-5 text-6xl md:text-8xl font-black text-slate-900 opacity-5 pointer-events-none transform -rotate-30 origin-bottom-right select-none z-50">
+        TEAMDRCAT
+    </div>
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-16 relative">
+            <div class="ecg-line"></div>
+            <div class="relative">
+                 <svg class="w-16 h-16 mx-auto mb-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                <h1 class="text-4xl md:text-6xl font-extrabold gradient-text">Dashboard Y Khoa: Rau Tiền Đạo</h1>
+                <p class="mt-4 text-lg text-slate-700 max-w-3xl mx-auto"><strong>Dữ liệu được biên soạn và tổng hợp bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội và các Hướng dẫn Y Khoa cập nhật</strong></p>
+            </div>
+        </header>
+
+        <main class="space-y-16">
+            
+            <section id="definition" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">1. Đại Cương: Định nghĩa & Tần suất</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <table class="w-full text-sm text-left text-slate-600">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3 w-1/3">Hạng mục</th><th class="px-6 py-3 w-1/3">Nội dung chi tiết</th><th class="px-6 py-3 w-1/3">Điểm cốt lõi lâm sàng</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-6 py-4 font-semibold">Định nghĩa</td>
+                                <td class="px-6 py-4">Là tình trạng bánh rau bám ở đoạn dưới tử cung, che lấp một phần hoặc toàn bộ lỗ trong cổ tử cung.</td>
+                                <td rowspan="2" class="px-6 py-4 key-point-cell align-top">
+                                    <p class="mb-2">🔹 Nguyên nhân hàng đầu gây chảy máu 3 tháng cuối, là một <strong class="warning-highlight">cấp cứu sản khoa</strong>.</p>
+                                    <p>🔹 Phải luôn được nghĩ đến đầu tiên khi có chảy máu ở tam cá nguyệt thứ ba.</p>
+                                </td>
+                            </tr>
+                            <tr><td class="px-6 py-4 font-semibold">Tần suất</td><td class="px-6 py-4">Xảy ra ở khoảng 1/200 thai kỳ (0.5%). Tỷ lệ này tăng lên ở các nhóm nguy cơ cao.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="classification" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">2. Phân loại</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                     <table class="w-full text-sm text-left text-slate-600">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3 w-1/3">Hạng mục</th><th class="px-6 py-3 w-1/3">Nội dung chi tiết</th><th class="px-6 py-3 w-1/3">Điểm cốt lõi lâm sàng</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Theo giải phẫu (Siêu âm)</td>
+                                <td class="px-6 py-4">
+                                    <ul class="list-none space-y-3">
+                                        <li><strong class="info-highlight">Rau bám thấp (Low-lying):</strong> Mép rau cách lỗ trong CTC < 20 mm.</li>
+                                        <li><strong class="warning-highlight">Rau bám mép (Marginal):</strong> Mép rau bám sát mép lỗ trong CTC.</li>
+                                        <li><strong class="danger-highlight flex items-center">Rau tiền đạo bán trung tâm (Partial):</strong> Rau che lấp một phần lỗ trong CTC.</li>
+                                        <li><strong class="danger-highlight flex items-center">Rau tiền đạo trung tâm (Complete):</strong> Rau che lấp hoàn toàn lỗ trong CTC.</li>
+                                    </ul>
+                                </td>
+                                <td rowspan="2" class="px-6 py-4 key-point-cell align-top">
+                                    <p class="mb-2">🔹 Phân loại giải phẫu là nền tảng tiên lượng và quyết định phương thức sinh.</p>
+                                    <p class="mb-2">🔹 <strong class="danger-highlight">Thể trung tâm & bán trung tâm là CHỈ ĐỊNH MỔ LẤY THAI TUYỆT ĐỐI.</strong></p>
+                                    <p>🔹 Siêu âm qua ngã âm đạo là tiêu chuẩn vàng, an toàn và chính xác.</p>
+                                </td>
+                            </tr>
+                            <tr><td class="px-6 py-4 font-semibold">Theo lâm sàng (Cổ điển)</td>
+                                <td class="px-6 py-4">Dựa vào mức độ chảy máu để tiên lượng, nhưng hiện nay ít dùng hơn phân loại giải phẫu.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="risk-factors" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">3. Yếu tố nguy cơ & Sinh lý bệnh</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <table class="w-full text-sm text-left text-slate-600">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3 w-1/3">Yếu tố nguy cơ</th><th class="px-6 py-3 w-1/3">Cơ chế giả định</th><th class="px-6 py-3 w-1/3">Điểm cốt lõi lâm sàng</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Sẹo tử cung</td><td class="px-6 py-4">Phôi có xu hướng làm tổ ở vị trí sẹo (thường ở đoạn dưới) do thay đổi cấu trúc và tưới máu. (Tiền sử <strong>mổ lấy thai</strong>, bóc nhân xơ).</td><td rowspan="4" class="px-6 py-4 key-point-cell align-top"><p class="mb-2">🔹 Khai thác kỹ tiền sử là <strong>bắt buộc</strong>.</p><p>🔹 <strong class="danger-highlight">⚠️ Cảnh báo cao độ: Rau tiền đạo + Sẹo mổ cũ = Nguy cơ rất cao bị Rau Cài Răng Lược (PAS).</strong></p></td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Tổn thương niêm mạc</td><td class="px-6 py-4">Niêm mạc ở đáy tử cung bị tổn thương, không thuận lợi cho việc làm tổ, buộc phôi phải di chuyển xuống thấp. (Tiền sử <strong>nạo, hút thai</strong>).</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Giảm tưới máu</td><td class="px-6 py-4">Tử cung giảm tưới máu (do <strong>tuổi mẹ lớn, đa sản, hút thuốc lá</strong>) khiến bánh rau phải phát triển diện bám rộng hơn để bù trừ, lan xuống đoạn dưới.</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Yếu tố khác</td><td class="px-6 py-4"><strong>Đa thai</strong> (diện tích rau lớn), <strong>IVF</strong> (cơ chế chưa rõ).</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="diagnosis" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">4. Triệu chứng & Chẩn đoán</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <table class="w-full text-sm">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3 w-1/3">Hạng mục</th><th class="px-6 py-3 w-1/3">Nội dung</th><th class="px-6 py-3 w-1/3">Điểm cốt lõi</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="px-6 py-4 font-semibold">Lâm sàng</td>
+                                <td class="px-6 py-4"><strong>Bộ ba kinh điển:</strong><br><ol class="list-decimal pl-5 mt-1 space-y-1"><li>Chảy máu âm đạo <strong class="text-red-600">đỏ tươi</strong>.</li><li>Xảy ra <strong class="text-red-600">đột ngột, không có nguyên nhân</strong>.</li><li>Thường <strong class="text-red-600">không đau bụng</strong>.</li></ol><p class="mt-2">Thêm: Thường tái phát, ngôi thai cao hoặc bất thường.</p></td>
+                                <td rowspan="2" class="px-6 py-4 key-point-cell align-top">
+                                    <p class="mb-2"><strong class="danger-highlight">⛔️ CHỐNG CHỈ ĐỊNH TUYỆT ĐỐI: Thăm khám âm đạo bằng tay</strong> khi chưa loại trừ.</p>
+                                    <p class="mb-2">🔹 Siêu âm qua ngã âm đạo là <strong class="safe-highlight">AN TOÀN</strong> và cần thiết.</p>
+                                    <p>🔹 Hiện tượng "di chuyển" của rau là do sự phát triển của đoạn dưới tử cung.</p>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-6 py-4 font-semibold">Cận lâm sàng</td>
+                                <td class="px-6 py-4"><strong>Siêu âm:</strong> <strong class="info-highlight">Tiêu chuẩn vàng</strong>. Chẩn đoán xác định sau 28 tuần.<br><strong>MRI:</strong> Hữu ích khi nghi ngờ rau cài răng lược, đặc biệt rau bám mặt sau.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="differential-diagnosis" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">5. Chẩn đoán phân biệt</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3">Bệnh lý</th><th class="px-6 py-3">Đau bụng</th><th class="px-6 py-3">Màu máu</th><th class="px-6 py-3">Trương lực TC</th><th class="px-6 py-3">Tình trạng thai</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b bg-blue-50"><td class="px-6 py-4 font-bold">Rau tiền đạo</td><td class="px-6 py-4">Không</td><td class="px-6 py-4">Đỏ tươi</td><td class="px-6 py-4">Mềm</td><td class="px-6 py-4">Thường bình thường</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-bold">Rau bong non</td><td class="px-6 py-4">Dữ dội</td><td class="px-6 py-4">Sẫm, không đông</td><td class="px-6 py-4">Cứng như gỗ</td><td class="px-6 py-4">Suy thai nhanh</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-bold">Vỡ tử cung</td><td class="px-6 py-4">Đau chói, dữ dội</td><td class="px-6 py-4">Đỏ tươi</td><td class="px-6 py-4">Mất cơn co</td><td class="px-6 py-4">Suy thai cấp</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-bold">Mạch máu tiền đạo (Vasa previa)</td><td class="px-6 py-4">Không</td><td class="px-6 py-4">Đỏ tươi (sau vỡ ối)</td><td class="px-6 py-4">Mềm</td><td class="px-6 py-4">Suy thai cấp tức thì</td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-bold">Nguyên nhân khác</td><td class="px-6 py-4" colspan="4">Polyp, viêm, ung thư CTC (chẩn đoán bằng khám mỏ vịt).</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="management" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">6. Xử trí</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                     <table class="w-full text-sm">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                            <tr><th class="px-6 py-3 w-1/4">Giai đoạn</th><th class="px-6 py-3 w-1/2">Chi tiết xử trí</th><th class="px-6 py-3 w-1/4">Điểm cốt lõi</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold align-top">Xử trí bảo tồn<br>(Chưa chuyển dạ)</td><td class="px-6 py-4"><strong>Chỉ định:</strong> Thai non tháng, chảy máu ít, mẹ con ổn định.<br><strong>Biện pháp:</strong><ul class="list-disc pl-5 mt-2 space-y-1"><li><strong>Nhập viện:</strong> Tại nơi có khả năng phẫu thuật & truyền máu.</li><li><strong>Nghỉ ngơi:</strong> Đặc biệt là "pelvic rest" (kiêng giao hợp, khám trong).</li><li><strong>Corticosteroid:</strong> Hỗ trợ phổi thai nhi nếu tuổi thai <35 tuần.</li><li><strong>Bù sắt/máu:</strong> Duy trì Hct > 30%.</li><li><strong>Thuốc giảm co (Tocolysis):</strong> Chỉ dùng khi có cơn co tử cung thực sự.</li></ul></td><td rowspan="2" class="px-6 py-4 key-point-cell align-top"><p class="mb-2">🔹 Mọi trường hợp phải được quản lý tại bệnh viện có <strong class="warning-highlight">phòng mổ và ngân hàng máu</strong>.</p><p class="mb-2">🔹 Thời điểm mổ chủ động nếu ổn định: <strong class="safe-highlight">36+0 đến 37+6 tuần</strong>.</p><p>🔹 Luôn chuẩn bị cho nguy cơ <strong>băng huyết sau sinh</strong>.</p></td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold align-top">Chấm dứt thai kỳ</td><td class="px-6 py-4"><strong>Chỉ định tuyệt đối:</strong> Chảy máu nặng đe dọa mẹ, suy thai, thai đủ tháng.<br><strong>Phương pháp:</strong><ul class="list-disc pl-5 mt-2 space-y-1"><li><strong class="text-blue-600">Mổ lấy thai:</strong> Cho thể trung tâm, bán trung tâm, hoặc khi có chảy máu nhiều/suy thai.</li><li><strong class="text-blue-600">Theo dõi sinh thường:</strong> Cân nhắc cho thể bám thấp (>20mm)/mép nếu không chảy máu, ngôi thuận. Luôn sẵn sàng mổ cấp cứu.</li></ul></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="accreta-spectrum" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-red-500 pl-4">7. Rau Cài Răng Lược (Placenta Accreta Spectrum - PAS)</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border-t-4 border-red-500">
+                    <table class="w-full text-sm">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                           <tr><th class="px-6 py-3 w-1/4">Hạng mục</th><th class="px-6 py-3 w-1/2">Chi tiết</th><th class="px-6 py-3 w-1/4">Điểm cốt lõi</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Định nghĩa & Phân loại</td><td class="px-6 py-4">Gai rau xâm lấn bất thường vào cơ tử cung:<br><ul class="list-disc pl-5 mt-1"><li><strong>Accreta:</strong> Bám vào cơ tử cung.</li><li><strong>Increta:</strong> Xâm lấn vào trong cơ tử cung.</li><li><strong>Percreta:</strong> Xuyên qua cơ tử cung, có thể xâm lấn tạng lân cận (bàng quang).</li></ul></td><td rowspan="2" class="px-6 py-4 key-point-cell align-top"><p class="mb-2">🔹 Đây là biến chứng <strong>đáng sợ nhất</strong> của rau tiền đạo.</p><p class="mb-2">🔹 Nguy cơ tăng theo số lần mổ lấy thai cũ.</p><p>🔹 Xử trí tối ưu là <strong class="danger-highlight">mổ lấy thai và cắt tử cung bán phần thấp</strong> mà không cố gắng bóc rau.</p></td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Chẩn đoán & Xử trí</td><td class="px-6 py-4"><strong>Chẩn đoán:</strong> Siêu âm (mất lớp giảm âm sau rau, nhiều xoang mạch máu - lacunae), MRI.<br><strong>Xử trí:</strong> Lên kế hoạch sinh chủ động (34-36 tuần) tại trung tâm tuyến trên với đội ngũ đa chuyên khoa (sản, niệu, gây mê, huyết học, X-quang can thiệp).</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="complications" class="section-container">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-l-4 border-cyan-500 pl-4">8. Biến chứng & Phòng bệnh</h2>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                     <table class="w-full text-sm">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-100">
+                           <tr><th class="px-6 py-3 w-1/3">Đối tượng</th><th class="px-6 py-3 w-1/3">Biến chứng</th><th class="px-6 py-3 w-1/3">Phòng bệnh & Tư vấn</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Đối với mẹ</td><td class="px-6 py-4"><ul class="list-disc pl-5 space-y-1"><li><strong>Băng huyết - Sốc mất máu</strong></li><li><strong>Rau cài răng lược (PAS)</strong></li><li>Đông máu nội mạch lan tỏa (DIC)</li><li>Tử vong mẹ.</li></ul></td><td rowspan="2" class="px-6 py-4 key-point-cell align-top"><p class="mb-2">🔹 Kế hoạch hóa gia đình, hạn chế nạo hút thai.</p><p class="mb-2">🔹 Chỉ định mổ lấy thai chặt chẽ.</p><p class="mb-2">🔹 Tư vấn nguy cơ tái phát cao trong lần mang thai sau.</p><p>🔹 Quản lý thai nghén chặt chẽ để phát hiện sớm.</p></td></tr>
+                            <tr class="border-b"><td class="px-6 py-4 font-semibold">Đối với con</td><td class="px-6 py-4"><ul class="list-disc pl-5 space-y-1"><li><strong>Sinh non</strong> (nguyên nhân hàng đầu)</li><li>Suy thai, ngạt, tử vong chu sinh</li><li>Nhẹ cân, ngôi thai bất thường</li></ul></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-16 text-slate-500 text-sm">
+            
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observers = [];
+            document.querySelectorAll('.section-container').forEach((section, index) => {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            setTimeout(() => {
+                               entry.target.classList.add('is-visible');
+                            }, index * 100); 
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                observer.observe(section);
+                observers.push(observer);
+            });
+        });
+    </script>
+</body>
+</html>
+
